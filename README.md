@@ -8,7 +8,7 @@ This project implements data mapping and filtering based on the following user s
 
 The script reads a raw dataset (`raw_data.csv`), matches values against the `lookup_key` column in a master reference file (`reference_data.xlsx`), extracts the matching rows, and generates a mapped output file.
 
----
+-----
 
 ## 🗂 Project Structure
 Mapping-Filtering/
