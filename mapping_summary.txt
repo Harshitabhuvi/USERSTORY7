@@ -1,0 +1,7 @@
+===== Mapping Summary =====
+Total Raw Records: 100
+Unique Lookup Values: 100
+Duplicate Values Removed: 0
+Matched Rows: 100
+Unmatched Values: 0
+Execution Time: 0.01 seconds
